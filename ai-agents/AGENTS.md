@@ -36,6 +36,7 @@ Rule #1: If you want exception to ANY rule, YOU MUST STOP and get explicit permi
 
 ## Naming and Comments
 
+  - When using any tool to write or modify documents, comments, or code, MUST keep the content focused on its subject, requirements, or behavior. NEVER include conversational attribution or collaboration history, such as "Mashu said" or "as requested by the user".
   - Names MUST tell what code does, not how it's implemented or its history
   - NEVER use implementation details in names (e.g., "ZodValidator", "MCPWrapper", "JSONParser")
   - NEVER use temporal/historical context in names (e.g., "NewAPI", "LegacyHandler", "UnifiedTool")
