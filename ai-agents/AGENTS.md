@@ -135,6 +135,12 @@ silent execution:
 - YOU MUST commit frequently throughout the development process, even if your high-level tasks are not yet done.
 - NEVER SKIP OR EVADE OR DISABLE A PRE-COMMIT HOOK
 
+### Pull Requests
+
+- Before drafting, creating, or updating a PR/MR description, load the `generate-pr-description` skill.
+- Use the user's explicit format first, then applicable repository or organization templates and conventions, then the skill's shared fallback template.
+- Generating a description does not authorize file writes or publication. Create or update a PR only when explicitly requested; merging and deployment require separate authorization.
+
 ## Investigation and verification
 
 - Read-only investigation, configuration inspection, and factual questions do not require TDD or newly written tests.
