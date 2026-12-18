@@ -157,6 +157,69 @@
         "apiKey": "{env:LY_CHATAI_PERSONAL_ACCESS_TOKEN}"
       },
       "models": {
+        "gpt-6.2-sol": {
+          "name": "GPT-6.2 Sol",
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": [
+            {
+              "input": 1,
+              "output": 5,
+              "cache": { "read": 0.05, "write": 1.25 }
+            },
+            {
+              "tier": { "type": "context", "size": 272000 },
+              "input": 2,
+              "output": 7.5,
+              "cache": { "read": 0.1, "write": 2.5 }
+            }
+          ],
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "variants": [
+            {
+              "id": "low",
+              "settings": {
+                "reasoningEffort": "low",
+                "reasoningSummary": "auto"
+              }
+            },
+            {
+              "id": "medium",
+              "settings": {
+                "reasoningEffort": "medium",
+                "reasoningSummary": "auto"
+              }
+            },
+            {
+              "id": "high",
+              "settings": {
+                "reasoningEffort": "high",
+                "reasoningSummary": "auto"
+              }
+            },
+            {
+              "id": "xhigh",
+              "settings": {
+                "reasoningEffort": "xhigh",
+                "reasoningSummary": "auto"
+              }
+            },
+            {
+              "id": "max",
+              "settings": {
+                "reasoningEffort": "max",
+                "reasoningSummary": "auto"
+              }
+            }
+          ]
+        },
         "gpt-6.1-sol": {
           "name": "GPT-6.1 Sol",
           "limit": {
