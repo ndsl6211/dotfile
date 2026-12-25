@@ -6,12 +6,12 @@ persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B',
                          'C', 'D', 'E', 'F', 'G', 'I', 'M', 'N', 'O', 'P', 'Q',
                          'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
 
-gaps.inner.horizontal = 20
-gaps.inner.vertical = 20
-gaps.outer.left = 20
-gaps.outer.right = 20
-gaps.outer.top = 20
-gaps.outer.bottom = 20
+gaps.inner.horizontal = 10
+gaps.inner.vertical = 10
+gaps.outer.left = 10
+gaps.outer.right = 10
+gaps.outer.top = 10
+gaps.outer.bottom = 10
 
 [mode.main.binding]
     alt-slash = 'layout tiles horizontal vertical'

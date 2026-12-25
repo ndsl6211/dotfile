@@ -101,8 +101,8 @@ class ConfigTest(unittest.TestCase):
         with CONFIG.open("rb") as config:
             gaps = tomllib.load(config)["gaps"]
 
-        self.assertEqual(gaps["inner"], {"horizontal": 20, "vertical": 20})
-        self.assertEqual(gaps["outer"], {"left": 20, "right": 20, "top": 20, "bottom": 20})
+        self.assertEqual(gaps["inner"], {"horizontal": 10, "vertical": 10})
+        self.assertEqual(gaps["outer"], {"left": 10, "right": 10, "top": 10, "bottom": 10})
 
     def test_workspace_and_window_shortcuts(self):
         with CONFIG.open("rb") as config:
