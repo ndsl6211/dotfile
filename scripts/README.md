@@ -29,3 +29,4 @@
 | `install_tmux.sh` | 連結 `.tmux.conf` 至家目錄 | `./scripts/install_tmux.sh [-r]` |
 | `install_gitui.sh` | 將 `gitui/` 連結至 `~/.config/gitui` | `./scripts/install_gitui.sh [-r]` |
 | `install_cowsay.sh` | 安裝自訂 cowsay 檔至 `~/.cowsay`（預設複製，加 `-s` 改 symlink） | `./scripts/install_cowsay.sh [-r] [-s]` |
+| `install_aerospace.sh` | 將 `aerospace.toml` 連結至 `~/.config/aerospace/`（支援 `XDG_CONFIG_HOME`） | `./scripts/install_aerospace.sh [-r]` |
